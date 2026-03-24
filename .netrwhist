@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =7
+let g:netrw_dirhist_7='/Users/yonas.million/.vim'
+let g:netrw_dirhist_6='/Users/yonas.million/Brentford/bfc_scraping/tmarkt_scraper/scrpr_nonleague_go'
+let g:netrw_dirhist_5='/Users/yonas.million/Brentford/bfc_scraping/tmarkt_scraper'
+let g:netrw_dirhist_4='/Users/yonas.million/Brentford/bfc_scraping'
+let g:netrw_dirhist_3='/Users/yonas.million/Brentford/yh_scraper_python/fixture_links/U18'
+let g:netrw_dirhist_2='/Users/yonas.million/Brentford/esp-scrpr'
+let g:netrw_dirhist_1='/Users/yonas.million/Brentford/bfc_scraping/json/Southern_South_25_26/2026_02_21'
+let g:netrw_dirhist_0='/Users/yonas.million/Brentford/bfc_scraping/json/Southern_South_25_26'
+let g:netrw_dirhist_9='/Users/yonas.million/Brentford/bfc_scraping/json'
+let g:netrw_dirhist_8='/Users/yonas.million/Brentford/esp-scrpr'
