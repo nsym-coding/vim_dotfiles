@@ -21,10 +21,10 @@ let lspServers = [
       \   args: []
       \ },
       \ #{
-      \   name: 'pyright',
+      \   name: 'pylsp',
       \   filetype: ['python'],
-      \   path: 'pyright-langserver',
-      \   args: ['--stdio']
+      \   path: '/opt/homebrew/bin/pylsp',
+      \   args: []
       \ },
       \ #{
       \   name: 'clangd',
@@ -57,7 +57,7 @@ autocmd FileType go           setlocal omnifunc=lsp#complete
 autocmd FileType python       setlocal omnifunc=lsp#complete
 autocmd FileType zig          setlocal omnifunc=lsp#complete
 autocmd FileType c,cpp,objc,objcpp setlocal omnifunc=lsp#complete
-autocmd FileType javascript,typescript,javascriptreact,typescriptreact setlocal omnifunc=lsp#complete
+" autocmd FileType javascript,typescript,javascriptreact,typescriptreact setlocal omnifunc=lsp#complete
 
 " Custom diagnostic sign characters
 autocmd User LspSetup call LspOptionsSet(#{

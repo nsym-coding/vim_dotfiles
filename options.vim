@@ -17,6 +17,7 @@ set expandtab
 set ignorecase
 set smartcase
 set incsearch
+set hlsearch
 
 " Appearance
 set background=dark
@@ -43,7 +44,13 @@ set scrolloff=8
 " Cursor responsiveness
 set updatetime=50
 
-set laststatus=2
 
 " Set wildmenu to display menu vertically
 set wildoptions=pum
+
+" Highlight cursor line
+set cursorline
+:highlight Cursorline cterm=bold ctermbg=black
+
+" Copy/Paste
+set clipboard=unnamed
